@@ -1,10 +1,10 @@
 class Wsnap < Formula
   desc "Save and restore your Mac's window layout across desktops and displays"
-  homepage "https://github.com/ly2960794590-blip/WindowSnapshot"
-  url "https://github.com/ly2960794590-blip/WindowSnapshot/releases/download/v0.2.0/wsnap-0.2.0.tar.gz"
-  sha256 "b7e45b15933c8f94cbcb2b5fcab97b8367e61a4e80cea2f679ffb92d5bccaa16"
+  homepage "https://github.com/Yangl-dev/WindowSnapshot"
+  url "https://github.com/Yangl-dev/WindowSnapshot/releases/download/v0.2.1/wsnap-0.2.1.tar.gz"
+  sha256 "c566ff2b2940447a460bbfe00381fbe5cfb4cdc19d369267f326a93e337ab6ac"
   license "MIT"
-  head "https://github.com/ly2960794590-blip/WindowSnapshot.git", branch: "main"
+  head "https://github.com/Yangl-dev/WindowSnapshot.git", branch: "main"
 
   depends_on macos: :ventura
 
