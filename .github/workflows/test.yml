@@ -11,9 +11,9 @@ jobs:
     runs-on: ${{ matrix.os }}
     steps:
       - name: Install exactly as the README says
-        run: brew install ly2960794590-blip/tap/wsnap
+        run: brew install Yangl-dev/tap/wsnap
       - name: Formula test
-        run: brew test ly2960794590-blip/tap/wsnap
+        run: brew test Yangl-dev/tap/wsnap
       - name: Run it
         run: |
           which wsnap
